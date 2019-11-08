@@ -1,5 +1,3 @@
-# Quickstart
-
 Here we will quickly explain how to quickly connect to the Blue10 API using the client and import some Vendor objects.
 
 ## Request an environment at Blue10
